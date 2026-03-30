@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.DS_Store
+media/
+script.md
+debug_scenes.py
+.claude/
